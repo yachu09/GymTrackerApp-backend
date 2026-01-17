@@ -1,0 +1,6 @@
+@ForgeTrackerAPI_HostAddress = http://localhost:5082
+
+GET {{ForgeTrackerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

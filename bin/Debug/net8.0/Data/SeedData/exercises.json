@@ -1,0 +1,194 @@
+[
+  {
+    "Name": "Bench Press",
+    "Description": "A classic chest exercise where you lie on a bench and press a barbell upward, targeting the chest, shoulders, and triceps.",
+    "MuscleGroup": "chest",
+    "ImageUrl": "http://172.20.10.3:5082/images/bench_press.png"
+  },
+  {
+    "Name": "Push Up",
+    "Description": "A bodyweight exercise performed on the floor, lowering and raising your body to strengthen the chest, shoulders, triceps, and core.",
+    "MuscleGroup": "chest",
+    "ImageUrl": "http://172.20.10.3:5082/images/push_up.png"
+  },
+  {
+    "Name": "Incline Dumbbell Press",
+    "Description": "Performed on an inclined bench, pressing dumbbells upward to emphasize the upper chest and front shoulders.",
+    "MuscleGroup": "chest",
+    "ImageUrl": "http://172.20.10.3:5082/images/incline_dumbbell_press.png"
+  },
+  {
+    "Name": "Pull Up",
+    "Description": "A bodyweight exercise where you lift your body up on a bar, targeting the back, biceps, and shoulders.",
+    "MuscleGroup": "back",
+    "ImageUrl": "http://172.20.10.3:5082/images/pull_up.png"
+  },
+  {
+    "Name": "Barbell Row",
+    "Description": "Bent over and pulling a barbell toward your torso, this move strengthens the upper and mid-back, lats, and biceps.",
+    "MuscleGroup": "back",
+    "ImageUrl": "http://172.20.10.3:5082/images/barbell_row.png"
+  },
+  {
+    "Name": "Single Dumbbell Row",
+    "Description": "One-arm row using a dumbbell, focusing on the lats, rhomboids, and rear shoulders.",
+    "MuscleGroup": "back",
+    "ImageUrl": "http://172.20.10.3:5082/images/single_dumbbell_row.png"
+  },
+  {
+    "Name": "Barbell Overhead Press",
+    "Description": "Pressing a barbell overhead while standing, working the shoulders, triceps, and upper chest.",
+    "MuscleGroup": "shoulders",
+    "ImageUrl": "http://172.20.10.3:5082/images/barbell_overhead_press.png"
+  },
+  {
+    "Name": "Dumbbell Shoulder Press",
+    "Description": "Seated or standing, pressing dumbbells overhead to target delts and triceps with more freedom of movement.",
+    "MuscleGroup": "shoulders",
+    "ImageUrl": "http://172.20.10.3:5082/images/dumbbell_shoulder_press.png"
+  },
+  {
+    "Name": "Romanian deadlift",
+    "Description": "A hip-hinge movement where you lower a barbell by pushing your hips back while keeping a neutral spine, targeting the hamstrings, glutes, and lower back.",
+    "MuscleGroup": "hamstrings",
+    "ImageUrl": "http://172.20.10.3:5082/images/romanian_deadlift.png"
+  },
+  {
+    "Name": "Bulgarian split squat",
+    "Description": "A single-leg squat variation with the rear foot elevated on a bench, targeting the quadriceps and glutes while improving balance and stability.",
+    "MuscleGroup": "quads",
+    "ImageUrl": "http://172.20.10.3:5082/images/bulgarian_split_squat.png"
+  },
+  {
+    "Name": "Lat pulldown",
+    "Description": "A machine exercise where you pull a wide bar down toward your upper chest while seated, targeting the lats, upper back, and biceps.",
+    "MuscleGroup": "back",
+    "ImageUrl": "http://172.20.10.3:5082/images/lat_pulldown.png"
+  },
+  {
+    "Name": "Leg press",
+    "Description": "A lower-body machine exercise where you press the platform away by extending your knees and hips, targeting the quadriceps, glutes, and hamstrings.",
+    "MuscleGroup": "quads",
+    "ImageUrl": "http://172.20.10.3:5082/images/leg_press.png"
+  },
+  {
+    "Name": "Leg extension",
+    "Description": "A machine exercise where you extend your knees to lift the padded lever, isolating and strengthening the quadriceps.",
+    "MuscleGroup": "quads",
+    "ImageUrl": "http://172.20.10.3:5082/images/leg_extension.png"
+  },
+  {
+    "Name": "Lying leg curl",
+    "Description": "A hamstring-focused machine exercise performed lying face down, curling the padded lever toward your glutes by flexing the knees.",
+    "MuscleGroup": "hamstrings",
+    "ImageUrl": "http://172.20.10.3:5082/images/lying_leg_curl.png"
+  },
+  {
+    "Name": "Standing calf raise",
+    "Description": "A lower-leg exercise where you raise your heels to stand on your toes, targeting the calf muscles (gastrocnemius and soleus).",
+    "MuscleGroup": "calves",
+    "ImageUrl": "http://172.20.10.3:5082/images/standing_calf_raise.png"
+  },
+  {
+    "Name": "Dumbbell wrist curl",
+    "Description": "A forearm isolation exercise where you curl a dumbbell by flexing the wrist, targeting the forearm flexors. Performed seated with the forearm supported on the thigh or a bench.",
+    "MuscleGroup": "forearms",
+    "ImageUrl": "http://172.20.10.3:5082/images/dumbbell_wrist_curl.png"
+  },
+  {
+    "Name": "Dumbbell reverse wrist curl",
+    "Description": "A forearm exercise where you extend the wrist to lift a dumbbell with an overhand grip, targeting the forearm extensors. Performed seated with the forearm supported on the thigh or a bench.",
+    "MuscleGroup": "forearms",
+    "ImageUrl": "http://172.20.10.3:5082/images/dumbbell_reverse_wrist_curl.png"
+  },
+  {
+    "Name": "Triceps rope pushdown",
+    "Description": "A cable exercise where you push the rope attachment down by extending your elbows, targeting the triceps while keeping the upper arms close to the torso.",
+    "MuscleGroup": "triceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/triceps_rope_pushdown.png"
+  },
+  {
+    "Name": "Overhead dumbbell triceps extension",
+    "Description": "A triceps exercise where you extend the elbows to raise a dumbbell overhead, targeting the triceps—especially the long head. Performed seated or standing with the upper arms kept close to the head.",
+    "MuscleGroup": "triceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/overhead_dumbbell_triceps_extension.png"
+  },
+  {
+    "Name": "Lying dumbbell triceps extension",
+    "Description": "Performed lying on a flat bench, you bend and extend the elbows to lower and raise dumbbells above the face/forehead area, targeting the triceps while keeping the upper arms relatively stable.",
+    "MuscleGroup": "triceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/lying_dumbbell_triceps_extension.png"
+  },
+  {
+    "Name": "Plank",
+    "Description": "A bodyweight isometric hold where you maintain a straight line from head to heels on your forearms and toes, targeting the core muscles (abs, obliques, and deep stabilizers).",
+    "MuscleGroup": "core",
+    "ImageUrl": "http://172.20.10.3:5082/images/plank.png"
+  },
+  {
+    "Name": "Hanging knee raise",
+    "Description": "Hanging from a pull-up bar, you raise your knees toward your chest by flexing the hips and curling the pelvis, targeting the core—especially the lower abs and hip flexors—while stabilizing with the lats and grip.",
+    "MuscleGroup": "core",
+    "ImageUrl": "http://172.20.10.3:5082/images/hanging_knee_raise.png"
+  },
+  {
+    "Name": "Dumbbell biceps curl",
+    "Description": "A classic biceps exercise where you curl dumbbells by flexing the elbows while keeping the upper arms relatively still, targeting the biceps and brachialis.",
+    "MuscleGroup": "biceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/dumbbell_biceps_curl.png"
+  },
+  {
+    "Name": "Hammer curl",
+    "Description": "A dumbbell curl performed with a neutral grip (palms facing each other), targeting the biceps, brachialis, and brachioradialis.",
+    "MuscleGroup": "biceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/hammer_curl.png"
+  },
+  {
+    "Name": "Preacher curl",
+    "Description": "A biceps isolation exercise performed with the upper arms supported on a preacher bench, curling a dumbbell or EZ-bar to target the biceps with strict form and reduced momentum.",
+    "MuscleGroup": "biceps",
+    "ImageUrl": "http://172.20.10.3:5082/images/preacher_curl.png"
+  },
+  {
+    "Name": "Kneeling cable crunch",
+    "Description": "A cable exercise performed kneeling, where you flex the spine to bring the ribs toward the pelvis, targeting the rectus abdominis with constant tension from the cable.",
+    "MuscleGroup": "abs",
+    "ImageUrl": "http://172.20.10.3:5082/images/kneeling_cable_crunch.png"
+  },
+  {
+    "Name": "Decline sit up",
+    "Description": "Performed on a decline bench, you curl your torso upward by flexing the spine to target the rectus abdominis, with increased difficulty due to the decline angle.",
+    "MuscleGroup": "abs",
+    "ImageUrl": "http://172.20.10.3:5082/images/decline_sit_up.png"
+  },
+  {
+    "Name": "Ab wheel rollout",
+    "Description": "A core exercise performed with an ab wheel where you roll forward under control and return, targeting the rectus abdominis and deep core stabilizers while keeping the spine neutral.",
+    "MuscleGroup": "abs",
+    "ImageUrl": "http://172.20.10.3:5082/images/ab_wheel_rollout.png"
+  },
+  {
+    "Name": "Barbell hip thrust",
+    "Description": "A glute-focused exercise where you lift your hips by extending the hips while your upper back is supported on a bench and a barbell rests across your hips.",
+    "MuscleGroup": "glutes",
+    "ImageUrl": "http://172.20.10.3:5082/images/barbell_hip_thrust.png"
+  },
+  {
+    "Name": "Cable glute kickback",
+    "Description": "A glute isolation exercise where you extend the hip to kick one leg back against cable resistance, targeting the gluteus maximus while keeping the torso stable.",
+    "MuscleGroup": "glutes",
+    "ImageUrl": "http://172.20.10.3:5082/images/cable_glute_kickback.png"
+  },
+  {
+    "Name": "Nordic hamstring curl",
+    "Description": "A bodyweight hamstring exercise where you lower your torso forward from a kneeling position while keeping the hips extended, then pull back using the hamstrings, targeting the hamstrings eccentrically.",
+    "MuscleGroup": "hamstrings",
+    "ImageUrl": "http://172.20.10.3:5082/images/nordic_hamstring_curl.png"
+  },
+  {
+    "Name": "Smith Machine Shoulder Press",
+    "Description": "Shoulder press using the guided Smith machine bar, providing stability while engaging the delts and triceps.",
+    "MuscleGroup": "shoulders",
+    "ImageUrl": "http://172.20.10.3:5082/images/smith_machine_shoulder_press.png"
+  }
+]

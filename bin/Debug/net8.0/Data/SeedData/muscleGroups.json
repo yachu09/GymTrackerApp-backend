@@ -1,0 +1,14 @@
+[
+  { "Name": "chest" },
+  { "Name": "back" },
+  { "Name": "shoulders" },
+  { "Name": "biceps" },
+  { "Name": "triceps" },
+  { "Name": "forearms" },
+  { "Name": "abs" },
+  { "Name": "glutes" },
+  { "Name": "hamstrings" },
+  { "Name": "quads" },
+  { "Name": "calves" },
+  { "Name": "core" }
+]
